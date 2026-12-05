@@ -1,10 +1,11 @@
-package com.growmighty.lectures.firstday.tangledmonolith.seller;
+package com.growmighty.lectures.firstday.tangledmonolith.seller.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
+// seller/domain/ 으로 옮기기
 @Entity
 @Table(name = "sellers")
 @Getter
