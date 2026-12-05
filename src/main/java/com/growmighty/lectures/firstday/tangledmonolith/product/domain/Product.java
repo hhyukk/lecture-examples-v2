@@ -1,4 +1,4 @@
-package com.growmighty.lectures.firstday.tangledmonolith.product;
+package com.growmighty.lectures.firstday.tangledmonolith.product.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
 
+// product/domain/ 으로 옮기기
 @Entity
 @Table(name = "products")
 @Getter

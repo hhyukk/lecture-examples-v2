@@ -3,7 +3,7 @@ package com.growmighty.lectures.firstday.tangledmonolith;
 import com.growmighty.lectures.firstday.tangledmonolith.order.Order;
 import com.growmighty.lectures.firstday.tangledmonolith.order.OrderItem;
 import com.growmighty.lectures.firstday.tangledmonolith.order.OrderRepository;
-import com.growmighty.lectures.firstday.tangledmonolith.product.Product;
+import com.growmighty.lectures.firstday.tangledmonolith.product.domain.Product;
 import com.growmighty.lectures.firstday.tangledmonolith.seller.domain.Seller;
 import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
 import jakarta.persistence.EntityManager;

@@ -2,8 +2,8 @@ package com.growmighty.lectures.firstday.tangledmonolith.order;
 
 import com.growmighty.lectures.firstday.tangledmonolith.payment.Payment;
 import com.growmighty.lectures.firstday.tangledmonolith.payment.PaymentService;
-import com.growmighty.lectures.firstday.tangledmonolith.product.Product;
-import com.growmighty.lectures.firstday.tangledmonolith.product.ProductService;
+import com.growmighty.lectures.firstday.tangledmonolith.product.domain.Product;
+import com.growmighty.lectures.firstday.tangledmonolith.product.application.ProductService;
 import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
 import com.growmighty.lectures.firstday.tangledmonolith.user.application.UserService;
 import lombok.RequiredArgsConstructor;
