@@ -1,7 +1,7 @@
 package com.growmighty.lectures.firstday.tangledmonolith.order;
 
-import com.growmighty.lectures.firstday.tangledmonolith.payment.Payment;
-import com.growmighty.lectures.firstday.tangledmonolith.payment.PaymentService;
+import com.growmighty.lectures.firstday.tangledmonolith.payment.domain.Payment;
+import com.growmighty.lectures.firstday.tangledmonolith.payment.application.PaymentService;
 import com.growmighty.lectures.firstday.tangledmonolith.product.domain.Product;
 import com.growmighty.lectures.firstday.tangledmonolith.product.application.ProductService;
 import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
