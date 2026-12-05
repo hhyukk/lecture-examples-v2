@@ -1,6 +1,5 @@
 package com.growmighty.lectures.firstday.tangledmonolith.order.application;
 
-import com.growmighty.lectures.firstday.tangledmonolith.order.presentation.OrderController;
 import com.growmighty.lectures.firstday.tangledmonolith.order.domain.Money;
 import com.growmighty.lectures.firstday.tangledmonolith.order.domain.Order;
 import com.growmighty.lectures.firstday.tangledmonolith.order.domain.OrderItem;
@@ -28,14 +27,16 @@ public class OrderService {
     private final ProductService productService;
     private final PaymentService paymentService;
 
+    // application 이 presentation 의 요청 DTO(OrderController.OrderItemRequest)를 받고 있다 → 안쪽 계층이 바깥 계층을 아는 상태
+    //  application 에 커맨드 DTO 를 만들고 placeOrder 가 그걸 받게 바꾸기
     @Transactional
-    public OrderResult placeOrder(Long userId, List<OrderController.OrderItemRequest> requests) {
+    public OrderResult placeOrder(Long userId, List<OrderItemCommand> commands) {
         User user = userService.getUser(userId);
 
         List<OrderItem> orderItems = new ArrayList<>();
-        for (OrderController.OrderItemRequest request : requests) {
-            Product product = productService.decreaseStock(request.productId(), request.quantity());
-            orderItems.add(OrderItem.create(product.getName(), product.getPrice(), product.getId(), request.quantity()));
+        for (OrderItemCommand command : commands) {
+            Product product = productService.decreaseStock(command.productId(), command.quantity());
+            orderItems.add(OrderItem.create(product.getName(), product.getPrice(), product.getId(), command.quantity()));
         }
 
         Order order = Order.create(user.getId(), orderItems);
