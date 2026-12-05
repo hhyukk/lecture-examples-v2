@@ -1,4 +1,4 @@
-package com.growmighty.lectures.firstday.tangledmonolith.order;
+package com.growmighty.lectures.firstday.tangledmonolith.order.domain;
 
 import jakarta.persistence.Embeddable;
 import lombok.AccessLevel;
@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.Objects;
 
+// order/domain/ 으로 옮기기
 @Embeddable
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)

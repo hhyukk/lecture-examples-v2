@@ -1,8 +1,9 @@
 package com.growmighty.lectures.firstday.tangledmonolith;
 
-import com.growmighty.lectures.firstday.tangledmonolith.order.Order;
-import com.growmighty.lectures.firstday.tangledmonolith.order.OrderItem;
-import com.growmighty.lectures.firstday.tangledmonolith.order.OrderRepository;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.Order;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.OrderItem;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.OrderRepository;
+import com.growmighty.lectures.firstday.tangledmonolith.order.infrastructure.OrderRepositoryAdapter;
 import com.growmighty.lectures.firstday.tangledmonolith.product.domain.Product;
 import com.growmighty.lectures.firstday.tangledmonolith.seller.domain.Seller;
 import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
@@ -11,6 +12,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
+import org.springframework.context.annotation.Import;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -18,7 +20,9 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-@DataJpaTest
+// Repository 를 나누면 여기서 주입받는 OrderRepository 는 domain 인터페이스가 된다
+//  @DataJpaTest 는 엔티티와 Spring Data JPA 리포지토리만 띄우고, 직접 만든 어댑터 빈은 만들지 않는다
+@DataJpaTest @Import(OrderRepositoryAdapter.class)
 class OrderRepositoryTests {
 
     @Autowired

@@ -1,4 +1,4 @@
-package com.growmighty.lectures.firstday.tangledmonolith.order;
+package com.growmighty.lectures.firstday.tangledmonolith.order.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
+// order/domain/ 으로 옮기기
 @Entity
 @Table(name = "orders")
 @Getter

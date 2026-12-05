@@ -1,5 +1,8 @@
-package com.growmighty.lectures.firstday.tangledmonolith.order;
+package com.growmighty.lectures.firstday.tangledmonolith.order.presentation;
 
+import com.growmighty.lectures.firstday.tangledmonolith.order.application.OrderConsistencyView;
+import com.growmighty.lectures.firstday.tangledmonolith.order.application.OrderResult;
+import com.growmighty.lectures.firstday.tangledmonolith.order.application.OrderService;
 import lombok.NonNull;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
@@ -7,6 +10,7 @@ import org.springframework.web.bind.annotation.*;
 import java.math.BigDecimal;
 import java.util.List;
 
+// order/presentation/ 으로 옮기기
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/orders")

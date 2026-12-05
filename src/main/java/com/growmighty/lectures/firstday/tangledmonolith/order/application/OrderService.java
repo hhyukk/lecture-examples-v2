@@ -1,11 +1,16 @@
-package com.growmighty.lectures.firstday.tangledmonolith.order;
+package com.growmighty.lectures.firstday.tangledmonolith.order.application;
 
+import com.growmighty.lectures.firstday.tangledmonolith.order.presentation.OrderController;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.Money;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.Order;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.OrderItem;
+import com.growmighty.lectures.firstday.tangledmonolith.order.domain.OrderRepository;
 import com.growmighty.lectures.firstday.tangledmonolith.payment.domain.Payment;
 import com.growmighty.lectures.firstday.tangledmonolith.payment.application.PaymentService;
 import com.growmighty.lectures.firstday.tangledmonolith.product.domain.Product;
 import com.growmighty.lectures.firstday.tangledmonolith.product.application.ProductService;
-import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
 import com.growmighty.lectures.firstday.tangledmonolith.user.application.UserService;
+import com.growmighty.lectures.firstday.tangledmonolith.user.domain.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -14,6 +19,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
+// order/application/ 으로 옮기기
 @Service
 @RequiredArgsConstructor
 public class OrderService {
