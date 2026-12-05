@@ -1,4 +1,4 @@
-package com.growmighty.lectures.firstday.tangledmonolith.cart;
+package com.growmighty.lectures.firstday.tangledmonolith.cart.domain;
 
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -8,6 +8,7 @@ import lombok.NoArgsConstructor;
 import java.util.ArrayList;
 import java.util.List;
 
+// cart/domain/ 으로 옮기기 (CartItem 과 함께)
 @Entity
 @Table(name = "carts")
 @Getter
